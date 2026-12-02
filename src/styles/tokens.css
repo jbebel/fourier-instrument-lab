@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Fourier Instrument Lab — Curated Acoustic Studio Design Tokens
+   Warm Daylight (Projector Default) & Brushed Studio Dark Theme
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  --bg-page: hsl(38 28% 95%);
+  --bg-surface: hsl(0 0% 100%);
+  --bg-recessed: hsl(36 22% 91%);
+  --bg-subtle: hsl(36 20% 94%);
+  --bg-hover: hsl(35 20% 88%);
+
+  --text-primary: hsl(218 24% 14%);
+  --text-secondary: hsl(216 14% 38%);
+  --text-muted: hsl(215 11% 52%);
+
+  --border-subtle: hsl(34 18% 84%);
+  --border-strong: hsl(34 16% 72%);
+
+  /* Warm acoustic terracotta/amber primary + studio teal accent */
+  --accent-primary: hsl(21 76% 44%);
+  --accent-primary-hover: hsl(21 80% 38%);
+  --accent-primary-fg: hsl(0 0% 100%);
+  --accent-primary-soft: hsl(21 76% 44% / 0.12);
+
+  --accent-teal: hsl(174 58% 34%);
+  --accent-teal-soft: hsl(174 58% 34% / 0.12);
+
+  --status-danger: hsl(4 72% 48%);
+  --status-danger-soft: hsl(4 72% 48% / 0.12);
+  --status-warning: hsl(37 86% 42%);
+  --status-warning-soft: hsl(37 86% 42% / 0.14);
+  --status-success: hsl(152 58% 34%);
+  --status-success-soft: hsl(152 58% 34% / 0.13);
+
+  /* Accessible instrument voice palette */
+  --voice-0: hsl(21 76% 45%);
+  --voice-1: hsl(174 60% 34%);
+  --voice-2: hsl(210 66% 42%);
+  --voice-3: hsl(38 82% 42%);
+  --voice-4: hsl(342 64% 46%);
+  --voice-5: hsl(146 52% 35%);
+
+  --shadow-card: 0 1px 2px hsl(218 24% 14% / 0.05), 0 4px 14px hsl(32 24% 30% / 0.06);
+  --shadow-elevated: 0 8px 24px hsl(218 24% 14% / 0.1);
+  --shadow-fader-thumb: 0 1px 3px hsl(218 24% 14% / 0.25);
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --fader-height: 142px;
+  --fader-width: 34px;
+}
+
+[data-theme='dark'] {
+  --bg-page: hsl(218 16% 10%);
+  --bg-surface: hsl(218 15% 14%);
+  --bg-recessed: hsl(218 18% 8%);
+  --bg-subtle: hsl(218 14% 18%);
+  --bg-hover: hsl(218 14% 22%);
+
+  --text-primary: hsl(38 22% 94%);
+  --text-secondary: hsl(216 14% 72%);
+  --text-muted: hsl(215 11% 56%);
+
+  --border-subtle: hsl(218 13% 23%);
+  --border-strong: hsl(218 13% 34%);
+
+  --accent-primary: hsl(24 84% 56%);
+  --accent-primary-hover: hsl(24 88% 62%);
+  --accent-primary-fg: hsl(218 22% 10%);
+  --accent-primary-soft: hsl(24 84% 56% / 0.16);
+
+  --accent-teal: hsl(172 58% 48%);
+  --accent-teal-soft: hsl(172 58% 48% / 0.16);
+
+  --status-danger: hsl(4 78% 58%);
+  --status-danger-soft: hsl(4 78% 58% / 0.16);
+  --status-warning: hsl(39 92% 54%);
+  --status-warning-soft: hsl(39 92% 54% / 0.16);
+  --status-success: hsl(152 58% 48%);
+  --status-success-soft: hsl(152 58% 48% / 0.16);
+
+  --voice-0: hsl(24 84% 56%);
+  --voice-1: hsl(172 58% 48%);
+  --voice-2: hsl(206 78% 60%);
+  --voice-3: hsl(42 88% 56%);
+  --voice-4: hsl(346 74% 62%);
+  --voice-5: hsl(146 58% 50%);
+
+  --shadow-card: 0 1px 2px hsl(0 0% 0% / 0.35), 0 6px 18px hsl(0 0% 0% / 0.25);
+  --shadow-elevated: 0 12px 30px hsl(0 0% 0% / 0.45);
+  --shadow-fader-thumb: 0 1px 4px hsl(0 0% 0% / 0.55);
+}
+
+/* Presenter Mode — optimized for classroom projectors & back-row legibility */
+[data-presenter='true'] {
+  font-size: 17px;
+  --fader-height: 174px;
+  --fader-width: 42px;
+}

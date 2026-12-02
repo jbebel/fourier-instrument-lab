@@ -1,0 +1,17 @@
+{
+  "name": "Fourier Instrument Lab",
+  "short_name": "Fourier Lab",
+  "description": "Interactive educational synthesizer for exploring musical timbre, harmonics, ADSR envelopes, and live microphone capture.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f1ea",
+  "theme_color": "#c85a1d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
